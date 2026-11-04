@@ -1,0 +1,13 @@
+# Ansys project/result files (keep in Google Drive)
+*.wbpj
+*_files/
+*.rst
+*.db
+
+# SolidWorks native + temp files
+*.SLDPRT
+*.SLDASM
+~$*
+
+# MATLAB autosaves
+*.asv
