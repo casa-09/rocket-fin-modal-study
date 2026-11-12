@@ -1,7 +1,7 @@
 %% Week 2 Beam Bending Hand Calcs
 % Rocket Fin Modal Study - Phase 1, Topic 2 (beam bending)
-% Author: Casey
-% Date:   Nov 2026
+% Author: Casey Ayres
+% Date:   Nov 10 2026
 %
 % Purpose: Work the Week 2 study guide examples with cantilever beam
 % theory. These numbers are the sanity checks for the ruler test (Week 6)

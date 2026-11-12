@@ -1,7 +1,7 @@
 %% Week 3 Vibration Hand Calcs
 % Rocket Fin Modal Study - Phase 1, Topic 3 (vibrations basics)
-% Author: Casey
-% Date:   Nov 2026
+% Author: Casey Ayres
+% Date:   Nov 11 2026
 % Units: SI (m, N, kg, s, Hz)
 
 clear; clc; close all;
