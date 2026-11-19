@@ -6,6 +6,7 @@
 
 # SolidWorks native + temp files
 *.SLDPRT
+*.SLDDRW
 *.SLDASM
 ~$*
 
